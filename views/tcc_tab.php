@@ -1,16 +1,6 @@
 <div id="tcc-tab"></div>
 
-<div id="lister" style="font-size: large; float: right;">
-    <a href="/show/listing/tcc/tcc" data-toggle="tooltip" data-placement="bottom" title="List">
-        <i class="btn btn-default tab-btn fa fa-list-alt"></i>
-    </a>
-</div>
-<div id="report_btn" style="font-size: large; float: right;">
-    <a href="/show/report/tcc/tcc_report" data-toggle="tooltip" data-placement="bottom" title="Report">
-        <i class="btn btn-default tab-btn fa fa-bar-chart-o"></i>
-    </a>
-</div>
-<h2><i class="fa fa-lock-open"></i> <span data-i18n="tcc.tcc"></span></h2>
+<h2><span data-i18n="tcc.tcc"></span></h2>
 <div style="clear: both"></div>
 
 <div id="tcc-tab-content">
