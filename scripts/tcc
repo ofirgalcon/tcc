@@ -314,10 +314,8 @@ def main():
     # Drop None values — plistlib cannot serialize them
     result = [{k: v for k, v in entry.items() if v is not None} for entry in result]
 
-    # Write TCC info results to cache
-
+    # Write TCC info results to cache (installer creates cache dir)
     cachedir = '%s/cache' % os.path.dirname(os.path.realpath(__file__))
-    os.makedirs(cachedir, exist_ok=True)
     output_plist = os.path.join(cachedir, 'tcc.plist')
     with open(output_plist, 'wb') as fp:
         plistlib.dump(result, fp, fmt=plistlib.FMT_XML)
