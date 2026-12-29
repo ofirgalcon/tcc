@@ -139,8 +139,7 @@ $(document).on('appReady', function(){
     var hideInactiveEnabled = false;
 
     var $tccPane = $('#tcc-tab-content').closest('.tab-pane');
-    $tccPane.find('#lister [data-toggle="tooltip"], #report_btn [data-toggle="tooltip"]')
-        .tooltip('destroy')
+            .tooltip('destroy')
         .tooltip({
             placement: 'bottom',
             container: 'body'
